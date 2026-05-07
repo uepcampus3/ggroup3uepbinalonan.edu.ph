@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>University of Eastern Pangasinan</title>
+
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="icon" href="src/images/uep-logo.png" type="image/png">
+
+        <!-- MARK: Bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+                integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+                crossorigin="anonymous">
+
+</head>
+
+<body class="bg-light d-flex flex-column min-vh-100" id="top">
+        <!-- MARK: navbar -->
+        <nav class="navbar navbar-expand-lg fixed-top bg-danger" data-bs-theme="dark">
+                <div class="container-fluid">
+
+                        <a class="navbar-brand h1" href="#">
+                                <img src="src/images/uep-logo.png" alt="uep-logo" width="30" height="30"
+                                        class="d-inline-block align-text-top me-2">
+                                University of Eastern Pangasinan
+                        </a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                                aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                        </button>
+
+                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                                <ul class="navbar-nav ms-auto gap-lg-3 mb-2 mb-lg-0">
+
+                                        <!-- MARK: navigation pages-->
+                                        <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                                        <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                                        <li class="nav-item"><a href="#" class="nav-link"
+                                                        data-page="courses">Courses</a></li>
+                                        <li class="nav-item"><a href="#" class="nav-link">News</a></li>
+                                        <li class="nav-item"><a href="#" class="nav-link">Team</a></li>
+                                        <li class="nav-item"><a href="#" class="nav-link">Contacts</a></li>
+
+                                </ul>
+                        </div>
+
+                </div>
+        </nav>
+
+        <div class="slider-wrapper container-fluid p-0 ">
+                <div class="slider">
+
+                        <!-- MARK: home pages -->
+                        <section id="home">
+                                <div class="row mt-2 me-2 ms-2 g-3">
+                                        <div class="borders col-12 col-md-8">
+                                                <div class="card w-100">
+                                                        <img src="src/images/uep_cover.jpg"
+                                                                class="card-img-top uep-cover" alt="...">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Welcome Uepians!</p>
+                                                                <p class="card-text">
+                                                                        The University of Eastern Pangasinan is the
+                                                                        first
+                                                                        institution of higher
+                                                                        education in the town of Binalonan and the
+                                                                        second one in
+                                                                        Pangasinan to
+                                                                        adopt a public-private partnership wherein the
+                                                                        government assumes
+                                                                        substantial financial grants and private
+                                                                        entities take
+                                                                        on the operations
+                                                                        of the university. The establishment of UEP
+                                                                        began in
+                                                                        2005 following a
+                                                                        dissertation paper authored by its founding
+                                                                        president,
+                                                                        Dr. Ramon V.
+                                                                        Guico III, structured around the idea of
+                                                                        creating a
+                                                                        world-class
+                                                                        institution that will provide the best practices
+                                                                        in
+                                                                        education to
+                                                                        students regardless of their social, cultural
+                                                                        and
+                                                                        financial background.
+                                                                </p>
+                                                                <button id="btn-enroll"
+                                                                        class="btn btn-danger float-end ps-3 pe-3 pt-2 pb-2 fw-bold">Enroll
+                                                                        Now</button>
+                                                        </div>
+                                                </div>
+                                        </div>
+
+                                        <div class="borders col-12 col-md-4">
+                                                <div class="card w-100">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">MISSION</p>
+                                                                <p class="card-text mb-5">
+                                                                        University of Eastern Pangasinan exist to
+                                                                        develop highly
+                                                                        competent
+                                                                        professionals and morally responsible
+                                                                        individuals
+                                                                        through innovations
+                                                                        and industry-oriented instruction, strong
+                                                                        relevant
+                                                                        research, responsive
+                                                                        extension programs, value-based curricular
+                                                                        offerings and
+                                                                        principle-centered culture that define the way
+                                                                        of life
+                                                                        in the
+                                                                        university.
+                                                                </p>
+                                                                <p class="card-title h5">VISION</p>
+                                                                <p class="card-text">
+                                                                        University of Eastern Pangasinan is the best
+                                                                        holistic
+                                                                        higher education
+                                                                        institution known to cultivate excellent and
+                                                                        virtuous
+                                                                        individuals to
+                                                                        become catalyst of progress and development for
+                                                                        both the
+                                                                        local and the
+                                                                        global communities.
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+
+                        </section>
+
+                        <!-- MARK: about page-->
+                        <section id="about">
+                                <div class="row m-3">
+                                        <div class="col-12 w-100">
+                                                <div class="card w-100">
+                                                        <img src="src/images/uep_cover.jpg" alt=""
+                                                                class="card-img-top uep-cover">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">
+                                                                        UEP OVERVIEW
+                                                                </p>
+                                                                <p class="card-text">
+                                                                        The University of Eastern Pangasinan is the
+                                                                        first institution of higher education in the
+                                                                        town of Binalonan and the second one in
+                                                                        Pangasinan to adopt a public-private partnership
+                                                                        wherein the government assumes substantial
+                                                                        financial grants and private entities take on
+                                                                        the operations of the university. The
+                                                                        establishment of UEP began in 2005 following a
+                                                                        dissertation paper authored by its founding
+                                                                        president, Dr. Ramon V. Guico III, structured
+                                                                        around the idea of creating a world-class
+                                                                        institution that will provide the best practices
+                                                                        in education to students regardless of their
+                                                                        social, cultural and financial
+                                                                        background.<br><br><br>
+
+
+
+                                                                        From its modest beginnings in an obscure
+                                                                        building located in the old public market, UEP
+                                                                        has emerged into a modern architectural display
+                                                                        along MacArthur Highway in barangay Canarvacanan
+                                                                        set against Binalonan’s pastoral backdrop. The
+                                                                        first of three towers was inaugurated in July
+                                                                        2012 and houses the university’s academic
+                                                                        departments including Criminology, Hospitality
+                                                                        and Management, Business Administration,
+                                                                        Elementary and Secondary Education, Midwifery
+                                                                        and Information Technology. The building, which
+                                                                        can accommodate 3,000 students, is also occupied
+                                                                        by 36 classrooms, the administrative office, a
+                                                                        library and demo laboratories where
+                                                                        course-related activities and practical
+                                                                        applications are conducted.<br><br><br>
+
+
+
+                                                                        Envisioned to be a center of learning in
+                                                                        Pangasinan, the campus community promotes
+                                                                        diversity among its students and ensures that
+                                                                        each one is given the opportunity to explore his
+                                                                        interests, take part in extracurricular
+                                                                        activities, nurture relationships and achieve
+                                                                        personal growth. UEP also distinguishes itself
+                                                                        for creating a culture of learning through a
+                                                                        well-designed campus that integrates modern
+                                                                        conveniences with the natural beauty of its
+                                                                        surroundings. Aside from the main building, a
+                                                                        garden plaza and food court are already in the
+                                                                        final stages of completion. Once the master plan
+                                                                        has been fully implemented, UEP will have
+                                                                        various facilities for learning and recreation
+                                                                        including more classrooms, a gymnasium,
+                                                                        basketball court and tennis court.<br><br><br>
+
+
+
+                                                                        In 2011, UEP presented its first batch of
+                                                                        graduates with degrees in BS Information
+                                                                        Technology (6), BS Business Administration (3),
+                                                                        BS Hospitality and Management (1) and diplomas
+                                                                        in Midwifery (6). In the succeeding year, the
+                                                                        University has more than doubled its graduates
+                                                                        and continues to attract enrollees from
+                                                                        Binalonan and neighboring towns in Pangasinan
+                                                                        with its affordable but quality education and a
+                                                                        faculty who are all experts in their respective
+                                                                        fields.<br>
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+
+                        <!-- MARK: courses page-->
+                        <section id="courses">
+                                <div class="row m-3 g-3">
+
+
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/courses/bsit.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">BSIT</p>
+                                                                <p class="card-text">Build real-world systems: software,
+                                                                        networks, databases, and IT solutions.</p>
+                                                                <button type="button"
+                                                                        class="btn btn-danger h5 float-end fw-bold"
+                                                                        data-bs-toggle="modal"
+                                                                        data-bs-target="#enrollment-modal">Enroll</button>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/courses/bsce.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">BSCE</p>
+                                                                <p class="card-text">Design and build infrastructure
+                                                                        like roads,
+                                                                        bridges, and buildings.</p>
+                                                                <button type="button"
+                                                                        class="btn btn-danger h5 float-end fw-bold"
+                                                                        data-bs-toggle="modal"
+                                                                        data-bs-target="#enrollment-modal">Enroll</button>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/courses/bscs.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">BSCS</p>
+                                                                <p class="card-text">Study programming, algorithms, and
+                                                                        the core
+                                                                        theory behind computing.</p>
+                                                                <button type="button"
+                                                                        class="btn btn-danger h5 float-end fw-bold"
+                                                                        data-bs-toggle="modal"
+                                                                        data-bs-target="#enrollment-modal">Enroll</button>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/courses/bseduc.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">BSEDUC</p>
+                                                                <p class="card-text">Preparation for teaching and
+                                                                        education
+                                                                        careers.</p>
+                                                                <button type="button"
+                                                                        class="btn btn-danger h5 float-end fw-bold"
+                                                                        data-bs-toggle="modal"
+                                                                        data-bs-target="#enrollment-modal">Enroll</button>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+
+
+                        <!-- MARK: news page-->
+                        <section id="news">
+                                <div class="m-3 mt-0">
+                                        <div class="container py-4">
+
+                                                <h1 class="fw-bold mb-4">School News</h1>
+
+                                                <div class="row g-4">
+
+                                                        <!-- MARK: News 1 -->
+                                                        <div class="col-12 col-md-4">
+                                                                <div class="card h-100">
+                                                                        <img src="src/images/News/sportfest.jpg"
+                                                                                class="card-img-top" alt="News Image 1">
+                                                                        <div class="card-body">
+                                                                                <h5 class="fw-bold">Sports Fest 2026
+                                                                                        Opening
+                                                                                </h5>
+                                                                                <p class="card-text">
+                                                                                        The school officially launches
+                                                                                        this
+                                                                                        year’s
+                                                                                        sports festival with exciting
+                                                                                        competitions and
+                                                                                        student participation.
+                                                                                </p>
+                                                                        </div>
+                                                                        <div class="card-footer text-muted">
+                                                                                Posted: April 2026
+                                                                        </div>
+                                                                </div>
+                                                        </div>
+
+                                                        <!-- MARK: News 2 -->
+                                                        <div class="col-12 col-md-4">
+                                                                <div class="card h-100">
+                                                                        <img src="src/images/News/techseminar.jpg"
+                                                                                class="card-img-top" alt="News Image 2">
+                                                                        <div class="card-body">
+                                                                                <h5 class="fw-bold">Tech Seminar for
+                                                                                        Students
+                                                                                </h5>
+                                                                                <p class="card-text">
+                                                                                        IT students attended a seminar
+                                                                                        on modern
+                                                                                        web
+                                                                                        development and emerging
+                                                                                        technologies in
+                                                                                        the
+                                                                                        industry.
+                                                                                </p>
+                                                                        </div>
+                                                                        <div class="card-footer text-muted">
+                                                                                Posted: April 2026
+                                                                        </div>
+                                                                </div>
+                                                        </div>
+
+                                                        <!-- MARK: News 3 -->
+                                                        <div class="col-12 col-md-4">
+                                                                <div class="card h-100">
+                                                                        <img src="src/images/News/campuselection.jpg"
+                                                                                class="card-img-top" alt="News Image 3">
+                                                                        <div class="card-body">
+                                                                                <h5 class="fw-bold">Student Organization
+                                                                                        Election</h5>
+                                                                                <p class="card-text">
+                                                                                        New student leaders have been
+                                                                                        elected to
+                                                                                        represent various departments
+                                                                                        for the
+                                                                                        upcoming
+                                                                                        school year.
+                                                                                </p>
+                                                                        </div>
+                                                                        <div class="card-footer text-muted">
+                                                                                Posted: April 2026
+                                                                        </div>
+                                                                </div>
+                                                        </div>
+
+                                                </div>
+
+                                        </div>
+                                </div>
+                        </section>
+
+                        <!-- MARK: team page-->
+                        <section id="team">
+                                <div class="row m-3 g-3 pb-5">
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/adrian.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Project Manager</p>
+                                                                <p class="card-text">Kenneth Adrian Oria Noces</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/estacio.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">UI/UX Designer</p>
+                                                                <p class="card-text">Gerald Estacio</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/marintes.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Html Developer</p>
+                                                                <p class="card-text">Roxan Martillana Marintes</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/villiamanca.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Css Designer</p>
+                                                                <p class="card-text">Villamanca, Pearl France I.</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/johnloyd.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Javascript Developer</p>
+                                                                <p class="card-text">Dela Cruz, Jhon Loyd Serquiña lods
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/ganigan.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Content Creator</p>
+                                                                <p class="card-text">Ganigan, Mark Jencint, B.</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/gemeniano.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Content Creator</p>
+                                                                <p class="card-text">Mary Grace Gemeniano</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                        <div class="col-12 col-md-3">
+                                                <div class="card w-100">
+                                                        <img src="src/images/profiles/imageplaceholder.jpg" alt=""
+                                                                class="card-img-top">
+                                                        <div class="card-body">
+                                                                <p class="card-title h5">Tester/Debugger</p>
+                                                                <p class="card-text">Josef Maglaya</p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+
+
+                        <!-- MARK: contacts page-->
+                        <section id="contacts">
+                                <div class="m-3 mt-0">
+                                        <div class="container py-4">
+
+                                                <h1 class="fw-bold mb-4">Contact Us</h1>
+
+                                                <div class="row g-4">
+
+                                                        <!-- MARK: Contact Info -->
+                                                        <div class="col-12 col-md-5">
+                                                                <div class="card h-100">
+                                                                        <div class="card-body">
+                                                                                <h5 class="fw-bold mb-3">School
+                                                                                        Information
+                                                                                </h5>
+
+                                                                                <p class="mb-2">
+                                                                                        <strong>Address:</strong>
+                                                                                        Binalonan, Pangasinan,
+                                                                                        Philippines
+                                                                                </p>
+                                                                                <p class="mb-2"><strong>Email:</strong>
+                                                                                        uep@gmail.com</p>
+                                                                                <p class="mb-2"><strong>Phone:</strong>
+                                                                                        +63 900
+                                                                                        000 0000</p>
+                                                                                <p class="mb-0"><strong>Office
+                                                                                                Hours:</strong>
+                                                                                        Mon - Fri (8:00 AM - 5:00 PM)
+                                                                                </p>
+                                                                        </div>
+                                                                </div>
+                                                        </div>
+
+                                                        <!-- MARK: Contact Form -->
+                                                        <div class="col-12 col-md-7">
+                                                                <div class="card">
+                                                                        <div class="card-body">
+                                                                                <h5 class="fw-bold mb-3">Send a Message
+                                                                                </h5>
+
+                                                                                <form id="contactForm">
+                                                                                        <div class="mb-3">
+                                                                                                <label
+                                                                                                        class="form-label">Name</label>
+                                                                                                <input type="text"
+                                                                                                        class="form-control"
+                                                                                                        placeholder="Your name"
+                                                                                                        required>
+                                                                                        </div>
+
+                                                                                        <div class="mb-3">
+                                                                                                <label
+                                                                                                        class="form-label">Email</label>
+                                                                                                <input type="email"
+                                                                                                        class="form-control"
+                                                                                                        placeholder="Your email"
+                                                                                                        required>
+                                                                                        </div>
+
+                                                                                        <div class="mb-3">
+                                                                                                <label
+                                                                                                        class="form-label">Message</label>
+                                                                                                <textarea
+                                                                                                        class="form-control"
+                                                                                                        rows="4"
+                                                                                                        placeholder="Your message"
+                                                                                                        required></textarea>
+                                                                                        </div>
+
+                                                                                        <button type="submit"
+                                                                                                class="btn btn-danger h5 float-end fw-bold">
+                                                                                                Send
+                                                                                        </button>
+                                                                                </form>
+
+                                                                        </div>
+                                                                </div>
+                                                        </div>
+
+
+                                                </div>
+
+
+                                        </div>
+                                </div>
+
+                        </section>
+                </div>
+        </div>
+
+
+        <footer class="mt-auto bg-dark text-white text-center py-3 ">
+                © 2026 UEP - University of Eastern Pangasinan. All rights reserved.
+        </footer>
+
+        <div class="modal" id="enrollment-modal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                                <div class="modal-header">
+                                        <h5 class="modal-title">Enrollment</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                        <p>
+                                                Enrollment Successful! Please wait for the confirmation email to
+                                                complete your enrollment. Thank you for choosing University of Eastern
+                                                Pangasinan!
+                                        </p>
+                                </div>
+                                <div class="modal-footer">
+                                        <button type="button" class="btn btn-danger fw-bold"
+                                                data-bs-dismiss="modal">Okay</button>
+                                </div>
+                        </div>
+                </div>
+        </div>
+
+        <div class="modal" id="msg-modal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                                <div class="modal-header">
+                                        <h5 class="modal-title">Message</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                        <p>
+                                                message sent! please wait for the confirmation email to receive our
+                                                response. Thank you for reaching out to University of Eastern
+                                                Pangasinan!
+                                        </p>
+                                </div>
+                                <div class="modal-footer">
+                                        <button type="button" class="btn btn-danger fw-bold"
+                                                data-bs-dismiss="modal">Okay</button>
+                                </div>
+                        </div>
+                </div>
+        </div>
+
+
+        <!--MARK: SCRIPTS-->
+        <script src="js/script.js"></script>
+
+        <!-- MARK: Bootstrap -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous">
+                </script>
+</body>
+
+</html>
